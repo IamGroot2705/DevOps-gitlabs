@@ -1,2 +1,1 @@
-#Git devops lab practice
-- This project is for learning Git branching.
+# DevOps Git Practice Project
